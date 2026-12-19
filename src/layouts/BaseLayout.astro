@@ -24,10 +24,14 @@ const nav = [
   { href: '/#varianten', label: 'Varianten' },
   { href: '/#contact', label: 'Contact' },
 ];
+
+// data-theme="light" op <html>: de site heeft vaste lichte vlakken (bg-white, text-navy).
+// Zonder dit attribuut zetten tokens.css en de prose van de preset op een apparaat in
+// donkere modus lichte tekst op die witte vlakken.
 ---
 
 <!doctype html>
-<html lang="nl">
+<html lang="nl" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
