@@ -57,7 +57,9 @@ const nav = [
           <span class="hidden sm:inline text-navy font-bold text-lg border-l border-grey-light/60 pl-3">GRiDS</span>
         </a>
         <nav class="flex-1 flex items-center justify-between">
-          <ul class="hidden md:flex gap-6 lg:gap-8 text-sm font-medium uppercase tracking-wide">
+          {/* Vast vanaf 768 px (het oude md): met md op 960 van het stijlpakket had de site
+              tussen 768 en 960 px geen menu (task-1790861504721-1). */}
+          <ul class="hidden min-[768px]:flex gap-6 lg:gap-8 text-sm font-medium uppercase tracking-wide">
             {nav.map((n) => (
               <li><a href={n.href} class="hover:text-bf-red no-underline transition-colors">{n.label}</a></li>
             ))}
